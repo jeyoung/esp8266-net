@@ -6,8 +6,12 @@
 
 #include "main.h"
 
+#ifndef WIFI_SSID
 #define WIFI_SSID "MY_SSID"
+#endif
+#ifndef WIFI_PASSWORD
 #define WIFI_PASSWORD "MY_PASSWORD"
+#endif
 
 #define BUTTON_PIN 0
 #define LED_PIN 2
